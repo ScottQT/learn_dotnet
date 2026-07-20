@@ -1,0 +1,45 @@
+@DotnetApiLearn_HostAddress = http://localhost:5201
+
+### WeatherForecast (Bài 1)
+GET {{DotnetApiLearn_HostAddress}}/WeatherForecast
+Accept: application/json
+
+###
+
+### Todos — list (Bài 2)
+GET {{DotnetApiLearn_HostAddress}}/api/todos
+Accept: application/json
+
+###
+
+### Todos — tạo
+POST {{DotnetApiLearn_HostAddress}}/api/todos
+Content-Type: application/json
+
+{
+  "title": "Hoc .NET API"
+}
+
+###
+
+### Todos — lấy theo id
+GET {{DotnetApiLearn_HostAddress}}/api/todos/1
+Accept: application/json
+
+###
+
+### Todos — cập nhật
+PUT {{DotnetApiLearn_HostAddress}}/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Hoc .NET API (xong)",
+  "isDone": true
+}
+
+###
+
+### Todos — xóa
+DELETE {{DotnetApiLearn_HostAddress}}/api/todos/1
+
+###
